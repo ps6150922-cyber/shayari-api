@@ -1,0 +1,1203 @@
+[
+  {
+    "id": 1,
+    "category": "Love",
+    "lang": "en",
+    "text": "Tumhari muskaan se hi shuru hoti hai zindagi meri,\nTum bin toh main khud ke liye bhi ajnabee hoon."
+  },
+  {
+    "id": 2,
+    "category": "Love",
+    "lang": "hi",
+    "text": "दिल के पास आपका घर बना लिया,\nआपकी यादों को आँखों में बसा लिया।"
+  },
+  {
+    "id": 3,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "अक्सर वही लोग रुलाते हैं,\nजो कहते हैं कि तुम हंसते हुए बहुत अच्छे लगते हो।"
+  },
+  {
+    "id": 4,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Hum bure hi theek hain,\nJab acche the tab kaun sa medal mil gaya tha!"
+  },
+  {
+    "id": 5,
+    "category": "Love",
+    "lang": "hi",
+    "text": "धड़कन को कुछ तो तसल्ली हुई,\nजब उसने मुस्कुरा कर देखा और कहा—सिर्फ तुम!"
+  },
+  {
+    "id": 6,
+    "category": "Love",
+    "lang": "en",
+    "text": "Zaroori nahi ki rishta khoon ka ho,\nKuch log bina rishte ke bhi zindagi ban jaate hain."
+  },
+  {
+    "id": 7,
+    "category": "Love",
+    "lang": "hi",
+    "text": "ना जाने कैसा ये तीर जिगर के पार हुआ है,\nतुमसे मिलने के बाद मुझे खुद से प्यार हुआ है।"
+  },
+  {
+    "id": 8,
+    "category": "Love",
+    "lang": "en",
+    "text": "Chehre par mere muskaan tera naam lene se aati hai,\nTu hi bata tu meri jaan hai ya meri zindagi?"
+  },
+  {
+    "id": 9,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "कमाल का हुनर था उसके पास हमें बर्बाद करने का,\nपहले दिल में जगह बनाई, फिर दिल ही तोड़ दिया।"
+  },
+  {
+    "id": 10,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Dikhayi na de par shamil zaroor hota hai,\nHar dukh mein koi na koi apna zaroor hota hai."
+  },
+  {
+    "id": 11,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "बदलते हुए लोगों के बारे में क्या कहूं जनाब,\nमैंने तो अपना ही साया अंधेरे में खोते देखा है।"
+  },
+  {
+    "id": 12,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Bahut andar tak tod dete hain wo aansu,\nJo raat ko chupchaap takiye par girte hain."
+  },
+  {
+    "id": 13,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "हमारी हैसियत का अंदाज़ा तुम क्या लगाओगे,\nहम तो वो हैं जो डूबती कश्ती को भी किनारे लगा देते हैं।"
+  },
+  {
+    "id": 14,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Sher apna ilaka badalta hai,\nRaaj karne ka andaz nahi!"
+  },
+  {
+    "id": 15,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "पीठ पीछे कौन क्या बोलता है फर्क नहीं पड़ता,\nसामने किसी का मुंह नहीं खुलता बस इतना ही काफी है।"
+  },
+  {
+    "id": 16,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Badshah nahi bazi palatne ka hunar rakhte hain,\nHum jahan khade hote hain, rules wahan se bante hain."
+  },
+  {
+    "id": 17,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "मंजिलें भी जिद्दी हैं, रास्ते भी जिद्दी हैं,\nदेखते हैं कल क्या होगा, हौसले भी तो जिद्दी हैं।"
+  },
+  {
+    "id": 18,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Waqt lagega par sab theek hoga,\nHamein jo chahiye, wahi naseeb hoga."
+  },
+  {
+    "id": 19,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "जीतने का असली मजा तब है,\nजब सारी दुनिया आपके हारने का इंतजार कर रही हो।"
+  },
+  {
+    "id": 20,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Khudi ko kar buland itna ki har taqdeer se pehle,\nKhuda bande se khud pooche bata teri raza kya hai."
+  },
+  {
+    "id": 21,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Dosti me log jaan dete hain,\nPar dete wahi hain jo pehle jaan le lete hain!"
+  },
+  {
+    "id": 22,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "सच्चा दोस्त वो नहीं जो हर वक्त तारीफ करे,\nदोस्त वो है जो गलती पर डांटे और मुसीबत में साथ खड़ा रहे।"
+  },
+  {
+    "id": 23,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Kismat walo ko milti hai aisi dosti,\nJahan gusse me bhi ek doosre ki fikar hoti hai."
+  },
+  {
+    "id": 24,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "लाखों दोस्त बनाना कोई बड़ी बात नहीं,\nबड़ी बात वो है जो लाखों के सामने अकेला आपका साथ दे।"
+  },
+  {
+    "id": 25,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "काल का भी उस पर क्या आघात हो,\nजिसके सिर पर महाकाल का हाथ हो।"
+  },
+  {
+    "id": 26,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Zamana chahe khilaf ho jaye koi parwah nahi,\nBas mere Mahakal ka aashirwad sath hona chahiye."
+  },
+  {
+    "id": 27,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "ना पूछो मुझसे मेरी पहचान,\nमैं तो भस्मधारी महाकाल का दीवाना हूँ।"
+  },
+  {
+    "id": 28,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Duniya ki har takat fiki pad jaati hai,\nJab mere Bholenath ki teesri aankh khulti hai."
+  },
+  {
+    "id": 29,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "दिल में कोई गम नहीं, और पढ़ने में हम कम नहीं,\nहमारी शायरी को जो लाइक ना करे, वो किसी गधे से कम नहीं!"
+  },
+  {
+    "id": 30,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Arz kiya hai... Wo tumse pyar karti hai dhokha mat dena,\nApni purani chappal uthao aur use mauka mat dena!"
+  },
+  {
+    "id": 31,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "नींद आती है तो एक ख्वाब आता है,\nख्वाब में एक चुड़ैल आती है, जो हूबहू तुम्हारी याद दिलाती है!"
+  },
+  {
+    "id": 32,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "उठकर देखिए इस नए सवेरे के नजारे को,\nहवा भी कह रही है सुप्रभात आपके जैसे प्यारे को।"
+  },
+  {
+    "id": 33,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "Suraj ki pehli kiran aapko khushiyan de,\nHar naya din aapko ek nayi umeed de. Good Morning!"
+  },
+  {
+    "id": 34,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "ताजी हवा में फूलों की महक हो,\nपहली किरण में चिड़ियों की चहक हो,\nजब भी खोलो आप अपनी आंखें,\nउनमें बस खुशियों की झलक हो। सुप्रभात!"
+  },
+  {
+    "id": 35,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "Chand ne chandni ko bikhera hai,\nTaron ne aasmaan ko ghera hai,\nSo jao aaram se, ab raat ka pehra hai."
+  },
+  {
+    "id": 36,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "दिनभर की थकान अब मिटा लीजिए,\nहो चुकी है रात, दीये बुझा दीजिए,\nएक प्यारा सा ख्वाब देखने के लिए,\nबस अपनी पलकों को गिरा लीजिए। शुभ रात्रि!"
+  },
+  {
+    "id": 37,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "Sone se pehle sabko maaf karke soya karo,\nKismat ka kya pata, kal subah waqt mile na mile. Good Night!"
+  },
+  {
+    "id": 38,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "ना शिकायत किसी से, ना किसी से अनबन है,\nबस कन्हैया की भक्ति में लीन यह मन है।"
+  },
+  {
+    "id": 39,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Gokul me jo kare niwas, wo hai gopiyo ke sang raas,\nKrishna jinka naam hai, aise prabhu ko humara pranam hai."
+  },
+  {
+    "id": 40,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "माखन चुराकर जिसने खाया, बंसी बजाकर जिसने नचाया,\nखुशी मनाओ उसके जन्मदिन की, जिसने दुनिया को प्रेम सिखाया।"
+  },
+  {
+    "id": 41,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Duniya ke rang kya dekhu, jab se tera rang chadha,\nKanhaiya ab toh har saans me bas tera naam hai badha."
+  },
+  {
+    "id": 42,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "संकट कटे मिटे सब पीरा,\nजो सुमिरै हनुमत बलबीरा।"
+  },
+  {
+    "id": 43,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Jinke man me hai Shriram, jinke tan me hai Shriram,\nJag me sabse shaktishali hai wo bajrangi hanuman."
+  },
+  {
+    "id": 44,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "भूत पिशाच निकट नहीं आवै,\nमहाबीर जब नाम सुनावै। जय श्री राम, जय हनुमान!"
+  },
+  {
+    "id": 45,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Duniya ke sankat door karne wale,\nMere Bajrangbali hain sabse nirale."
+  },
+  {
+    "id": 46,
+    "category": "Love",
+    "lang": "hi",
+    "text": "सच्ची मोहब्बत कभी खत्म नहीं होती,\nबस वक्त के साथ खामोश हो जाती है।"
+  },
+  {
+    "id": 47,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "हंसते हुए चेहरे भी अंदर से रोते हैं,\nकुछ लोग अपनी तकलीफ किसी से नहीं कहते।"
+  },
+  {
+    "id": 48,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "हम अपना वक्त बर्बाद नहीं करते,\nजो हमसे नजरें फेर ले, हम उसे दोबारा याद नहीं करते।"
+  },
+  {
+    "id": 49,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "संघर्ष की राह पर जो चलता है,\nवही एक दिन इतिहास बदलता है।"
+  },
+  {
+    "id": 50,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "चिलम की धुंध में हम खो जाते हैं,\nमहाकाल का नाम लेते ही सब दुख दूर हो जाते हैं।"
+  },
+  {
+    "id": 51,
+    "category": "Love",
+    "lang": "hi",
+    "text": "धड़कन की आवाज़ से इस दिल को एहसास होता है,\nजब कोई अपना हर पल हमारे पास होता है।"
+  },
+  {
+    "id": 52,
+    "category": "Love",
+    "lang": "en",
+    "text": "Aankhon ki chamak aur dil ki dhadkan ho tum,\nZindagi mein meri sabse pyari uljhan ho tum."
+  },
+  {
+    "id": 53,
+    "category": "Love",
+    "lang": "hi",
+    "text": "तेरी सादगी ही सबसे हसीन है इस जहाँ में,\nवरना चेहरे तो यहाँ हज़ारों बिखरे पड़े हैं।"
+  },
+  {
+    "id": 54,
+    "category": "Love",
+    "lang": "en",
+    "text": "Chupke se aakar is dil mein utar jaate ho,\nTum meri har saas mein khushbu ban kar bikhar jaate ho."
+  },
+  {
+    "id": 55,
+    "category": "Love",
+    "lang": "hi",
+    "text": "लोग कहते हैं कि प्यार सिर्फ एक बार होता है,\nपर मैं जब-जब तुम्हें देखता हूँ, मुझे हर बार होता है।"
+  },
+  {
+    "id": 56,
+    "category": "Love",
+    "lang": "en",
+    "text": "Duniya ke liye tum ek insaan ho sakti hai,\nPar mere liye tum meri poori duniya ho."
+  },
+  {
+    "id": 57,
+    "category": "Love",
+    "lang": "hi",
+    "text": "ना कोई तमन्ना है, ना कोई हसरत है,\nबस तुम रहो साथ मेरे, इतनी सी चाहत है।"
+  },
+  {
+    "id": 58,
+    "category": "Love",
+    "lang": "en",
+    "text": "Suno... Tum meri wo aadat ho,\nJise main chah kar bhi kabhi chhod nahi sakta."
+  },
+  {
+    "id": 59,
+    "category": "Love",
+    "lang": "hi",
+    "text": "तुम्हारी याद भी किसी दौलत से कम नहीं,\nतिजोरी में बंद रखूँ तो भी धड़कनें चलती रहती हैं।"
+  },
+  {
+    "id": 60,
+    "category": "Love",
+    "lang": "en",
+    "text": "Ishq ka safar haseen hai agar hamsafar tum jaisa ho,\nDil toh ek khilona hai, par isme basa chehra tum jaisa ho."
+  },
+  {
+    "id": 61,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "उम्मीदें जब टूटती हैं तो आवाज़ नहीं होती,\nबस इंसान अंदर से थोड़ा सा खामोश हो जाता है।"
+  },
+  {
+    "id": 62,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Bhool jana toh rasm-e-duniya hai janaab,\nHumne toh dilon ke raste badalte dekhe hain."
+  },
+  {
+    "id": 63,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "कांच की तरह होते हैं हम जैसे टूटे हुए लोग,\nजो भी छूता है, उसे ही ज़ख्म दे बैठते हैं।"
+  },
+  {
+    "id": 64,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Haste hue chehron mein bhi dard chupa hota hai,\nZaroori nahi ki har rone wala hi pareshan ho."
+  },
+  {
+    "id": 65,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "कितना अजीब है ना ये मोहब्बत का खेल भी,\nएक थक कर सो गया, और एक रोते-रोते जाग रहा है।"
+  },
+  {
+    "id": 66,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Zakhm itne gehre hain ki dikhaye nahi jaate,\nAur dard aisa hai ki kisi ko bataye nahi jaate."
+  },
+  {
+    "id": 67,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "वक्त ने तो बस बदलना सिखाया था हमें,\nपर अपनों ने तो पूरा जीना ही छुड़वा दिया।"
+  },
+  {
+    "id": 68,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Alvida keh diya unhone humein ye bol kar,\nKi tumhare paas ab hamare liye waqt nahi hota."
+  },
+  {
+    "id": 69,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "दिल की महफ़िल में आज सन्नाटा सा छा गया,\nजब कोई अपना चुपके से पराया हो गया।"
+  },
+  {
+    "id": 70,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Waqt ke sath sab badal jata hai sahib,\nPehele log baatein karte the, ab yaad karte hain."
+  },
+  {
+    "id": 71,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "अपनी शख्सियत ऐसी रखो कि कोई तुम्हें भूल ना पाए,\nनफरत तो दूर की बात है, कोई दोबारा आँख भी ना मिला पाए।"
+  },
+  {
+    "id": 72,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Mera attitude meri aukaat ke hisab se hai,\nAur tumhari aukaat mere attitude se kam hai."
+  },
+  {
+    "id": 73,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "हम वो समंदर हैं जिसका कोई किनारा नहीं होता,\nहमारी पीठ पीछे बात करने वालों का कोई सहारा नहीं होता।"
+  },
+  {
+    "id": 74,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Status lagane se rutba nahi badalta,\nKismat badalni hai toh khud ki mehnati ban jao."
+  },
+  {
+    "id": 75,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "पहचान तो सबसे है हमारी, लेकिन भरोसा किसी पर नहीं,\nअपनी मर्ज़ी के मालिक हैं हम, किसी के तलवे चाटते नहीं।"
+  },
+  {
+    "id": 76,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Zindagi apne dum par jiyi jaati hai,\nDoosron ke kandhon par toh sirf janaze uthte hain."
+  },
+  {
+    "id": 77,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "तुम जलते रहो आग की तरह, हम चमकते रहेंगे चिराग की तरह,\nबराबरी करने की औकात नहीं, और बात करते हैं नवाब की तरह।"
+  },
+  {
+    "id": 78,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Hum jahan jaate hain wahan raaj karte hain,\nKyuki hamara andaz hi sabse alag hota hai."
+  },
+  {
+    "id": 79,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "नवाबों के खानदान से नहीं हैं हम, पर मिजाज शाही रखते हैं,\nजो एक बार दिल से उतर जाए, उसे दोबारा याद नहीं रखते।"
+  },
+  {
+    "id": 80,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Khel chahe koi bhi ho, rule hamara hoga,\nJeet hamari hogi aur shor poore shahar mein hoga."
+  },
+  {
+    "id": 81,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "उठो, जागो और तब तक मत रुको,\nजब तक तुम्हें तुम्हारी मंजिल हासिल ना हो जाए।"
+  },
+  {
+    "id": 82,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Success ki ek hi nishaani hai,\nWo mehnat karne walo par fida ho jaati hai."
+  },
+  {
+    "id": 83,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "निराश मत होना कभी जिंदगी में,\nक्या पता कल का दिन आज से भी बेहतर हो।"
+  },
+  {
+    "id": 84,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Mushkilein toh sabki zindagi mein aati hain,\nPar jeetata wahi hai jo har nahi maanta."
+  },
+  {
+    "id": 85,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "ख्वाब जिनके ऊँचे और मस्त होते हैं,\nइम्तिहान भी उनके ज़बरदस्त होते हैं।"
+  },
+  {
+    "id": 86,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Apni qismat khud likhni padti hai,\nYeh koi badla hua status nahi jo doosra badal de."
+  },
+  {
+    "id": 87,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "गिरना भी अच्छा है औकात का पता चलता है,\nबढ़ते हैं जब हाथ उठाने को, तो अपनों का पता चलता है।"
+  },
+  {
+    "id": 88,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Focus on your goals, not on the noise,\nBecause your success will make the real voice."
+  },
+  {
+    "id": 89,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "बिना संघर्ष के कोई महान नहीं होता,\nपत्थर पर जब तक चोट ना पड़े, तब तक वो भगवान नहीं होता।"
+  },
+  {
+    "id": 90,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Mehnat itni khamoshi se karo,\nKi kamyabi shor macha de."
+  },
+  {
+    "id": 91,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "सच्ची दोस्ती एक वरदान की तरह होती है,\nजहाँ शब्द कम और जज्बात ज़्यादा होते हैं।"
+  },
+  {
+    "id": 92,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Dost wahi hai jo dukh me hasaye,\nAur khushi me kahe... Chal treat de ab jaldi!"
+  },
+  {
+    "id": 93,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "दाम ऊंचे हो सकते हैं हमारी चीज़ों के,\nपर हमारी दोस्ती की कोई कीमत नहीं लगा सकता।"
+  },
+  {
+    "id": 94,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Ek sacha dost 100 rishtedaron se behtar hota hai,\nJo har musibat mein sabse pehle aage khada hota hai."
+  },
+  {
+    "id": 95,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "वक्त बदल सकता है, दुनिया बदल सकती है,\nपर यारों की महफ़िल कभी नहीं बदल सकती।"
+  },
+  {
+    "id": 96,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Dosti ka rishta sabse nirala hota hai,\nIsme na koi chota na koi bada hota hai."
+  },
+  {
+    "id": 97,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "ज़िंदगी की उलझनों को कम कर देते हैं वो दोस्त,\nजो बस गले लगाकर कहते हैं... 'चिंता मत कर, मैं हूँ ना!'"
+  },
+  {
+    "id": 98,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Bina bataye dil ki baat jaan lete hain,\nKamine dost hi hote hain jo har dukh baant lete hain."
+  },
+  {
+    "id": 99,
+    "category": "Friendship",
+    "lang": "hi",
+    "text": "दुनियादारी में भले ही हम पीछे रह जाएँ,\nपर यारी निभाने में हम हमेशा सबसे आगे रहेंगे।"
+  },
+  {
+    "id": 100,
+    "category": "Friendship",
+    "lang": "en",
+    "text": "Har mod par sath nibhayenge hum,\nDosti ki kasam, kabhi rula kar nahi jayenge hum."
+  },
+  {
+    "id": 101,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "अकाल मृत्यु वो मरे जो काम करे चंडाल का,\nकाल उसका क्या करे जो भक्त हो महाकाल का।"
+  },
+  {
+    "id": 102,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Chinta nahi hai mujhe kisi baat ki,\nKyuki sar par kripa hai mere Bholenath ki."
+  },
+  {
+    "id": 103,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "दौलत छोड़ी, शोहरत छोड़ी, छोड़ दिया सारा संसार,\nमहाकाल की भक्ति में मिल गया मुझे सच्चा प्यार।"
+  },
+  {
+    "id": 104,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Sari duniya jhukti hai jiske samne,\nHum unhe Bholenath aur Mahakal kehte hain."
+  },
+  {
+    "id": 105,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "हाथ में डमरू, गले में सर्प की माला है,\nमेरे महाकाल की लीला ही सबसे निराला है।"
+  },
+  {
+    "id": 106,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Bhasm ko ango par lagakar jo karte hain dhyan,\nWo hi hain hamare Mahakal sabse mahaan."
+  },
+  {
+    "id": 107,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "लोग ढूंढते हैं सुकून दुनिया के कोनों में,\nहमें तो सुकून मिलता है महाकाल के चरणों में।"
+  },
+  {
+    "id": 108,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Kripa jispar ho jaye Bhole Baba ki,\nKismat chamak jaati hai us bande ki."
+  },
+  {
+    "id": 109,
+    "category": "Mahakal",
+    "lang": "hi",
+    "text": "शिव की ज्योति से नूर मिलता है, सबके दिलों को सुरूर मिलता है,\nजो भी जाता है भोले के द्वार, उसे कुछ न कुछ ज़रूर मिलता है।"
+  },
+  {
+    "id": 110,
+    "category": "Mahakal",
+    "lang": "en",
+    "text": "Har har Mahadev ka naara lagakar hum jiyenge,\nBholenath ki kripa se hum har gam ko piyenge."
+  },
+  {
+    "id": 111,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "मोहब्बत के खर्चे भी बड़े भारी होते हैं,\nथिएटर की टिकटें भी जेब पर भारी होती हैं!"
+  },
+  {
+    "id": 112,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Humne unse pucha... Kya tum mujhse pyar karti ho?\nWo boli... Bhaiya line mein khade raho, bakwas mat karo!"
+  },
+  {
+    "id": 113,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "सच्चा प्यार सिर्फ किताबों में ही अच्छा लगता है,\nरियल लाइफ में तो बस रिचार्ज का खर्चा लगता है!"
+  },
+  {
+    "id": 114,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Arz kiya hai... Exam ke din dimaag bilkul khali hota hai,\nJaise bank account mein balance zero wali bimaari hota hai!"
+  },
+  {
+    "id": 115,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "दुनिया में दो ही चीज़ें सबसे ज़्यादा मुश्किल हैं,\nएक तो बिना पढ़े पास होना, और दूसरा खुद को सुंदर ना समझना!"
+  },
+  {
+    "id": 116,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Zindagi mein dukh toh bahut hain par kya karein,\nZomato se khana mangakar haseen lagta hai sab kuch!"
+  },
+  {
+    "id": 117,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "शादीशुदा लोग कभी झूठ नहीं बोलते,\nवो तो बस शांति बनाए रखने के लिए सच को छुपा लेते हैं!"
+  },
+  {
+    "id": 118,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Pyar ke chakkar mein padkar dimaag kharab mat karo,\nSubah utho, chai piyo aur so jao!"
+  },
+  {
+    "id": 119,
+    "category": "Funny",
+    "lang": "hi",
+    "text": "दिल दिया था आशिक समझकर, उसने चबा लिया चिंगम समझकर,\nअब तो नफ़रत हो गई है इस मोहब्बत से!"
+  },
+  {
+    "id": 120,
+    "category": "Funny",
+    "lang": "en",
+    "text": "Status laga kar log sochte hain ki wo bade hain,\nReal me wo sab raste par khade hain!"
+  },
+  {
+    "id": 121,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "सवेरे की पहली किरण आपके चेहरे पर मुस्कान लाए,\nयह नया दिन आपके जीवन में खुशियों की बहार लाए।"
+  },
+  {
+    "id": 122,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "Fresh morning, fresh day, fresh hopes!\nMay your day be filled with lots of happiness. Good Morning!"
+  },
+  {
+    "id": 123,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "फूलों ने अमृत का जाम भेजा है, सूरज ने गगन से सलाम भेजा है,\nमुबारक हो आपको यह नई सुबह, हमने दिल से आपको पैगाम भेजा है।"
+  },
+  {
+    "id": 124,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "Open your eyes and see the beautiful world,\nLife is waiting for you to make it beautiful. Suprabhat!"
+  },
+  {
+    "id": 125,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "खुशबू बनकर आपकी सांसों में समा जाएंगे, सुकून बनकर आपके दिल में उतर जाएंगे,\nसुबह उठकर जब आप अपनी आंखें खोलेंगे, हम दुआ बनकर सामने नजर आएंगे।"
+  },
+  {
+    "id": 126,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "A new sun, a new day, a new beginning,\nMay success find you in everything you do. Good Morning!"
+  },
+  {
+    "id": 127,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "मुस्कुराहट का कोई मोल नहीं होता, रिश्तों का कोई तोल नहीं होता,\nलोग तो मिल जाते हैं हर मोड़ पर, पर हर कोई आपकी तरह अनमोल नहीं होता। सुप्रभात!"
+  },
+  {
+    "id": 128,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "Let go of yesterday's worries and welcome today with a smile,\nYou are capable of achieving great things."
+  },
+  {
+    "id": 129,
+    "category": "Good Morning",
+    "lang": "hi",
+    "text": "जैसे सुबह की किरणें अंधेरे को दूर करती हैं,\nवैसे ही आपकी मुस्कान हमारे दिल को रोशन करती है।"
+  },
+  {
+    "id": 130,
+    "category": "Good Morning",
+    "lang": "en",
+    "text": "A sweet text for a sweet person on a sweet morning,\nHave a wonderful day ahead!"
+  },
+  {
+    "id": 131,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "रात की तन्हाई में आपकी याद आती है, चाँद की चाँदनी दिल को बहलाती है,\nसो जाइए आराम से मीठे ख्वाबों के साथ, सुबह फिर एक नई उम्मीद जगाती है।"
+  },
+  {
+    "id": 132,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "The stars are shining bright, the moon is full of light,\nClose your eyes and sleep tight. Good Night!"
+  },
+  {
+    "id": 133,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "दिन की सारी थकान को भुलाकर, मीठे सपनों की दुनिया में खो जाइए,\nरात हो चुकी है काफी गहरी, अब चुपचाप आँखें बंद करके सो जाइए।"
+  },
+  {
+    "id": 134,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "May your dreams be as sweet and beautiful as you are,\nSending you a big warm hug. Good Night!"
+  },
+  {
+    "id": 135,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "चमकते तारों को अब विदा कहिए, चाँद की गोद में आराम से रहिए,\nसुबह फिर मिलेंगे एक नए अंदाज़ के साथ, तब तक के लिए शुभ रात्रि कहिए।"
+  },
+  {
+    "id": 136,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "Relax your mind, body, and soul,\nTomorrow is a new day to reach your goal. Sleep well!"
+  },
+  {
+    "id": 137,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "दीपक में अगर नूर ना होता, तो ये दिल किसी की याद में मजबूर ना होता,\nहम आपको शुभ रात्रि कहने ज़रूर आते, अगर आपका घर हमसे इतनी दूर ना होता।"
+  },
+  {
+    "id": 138,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "Forget what happened today, tomorrow brings new possibilities,\nHave a peaceful night."
+  },
+  {
+    "id": 139,
+    "category": "Good Night",
+    "lang": "hi",
+    "text": "रात आई है तो सोने की तैयारी कीजिए, फालतू की बातों से अब दूरी बना लीजिए,\nआएगा कोई प्यारा सा ख्वाब सपनों में, बस पलकों को थोड़ा सा भारी कीजिए।"
+  },
+  {
+    "id": 140,
+    "category": "Good Night",
+    "lang": "en",
+    "text": "As the day turns into night, keep your worries out of sight,\nGood night and sleep sweet."
+  },
+  {
+    "id": 141,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "गोकुल का ग्वाला, देवकी का लाला, जिसने पूरे संसार को संभाला,\nऐसे मेरे कान्हा को नमन है, जो हर लेता है भक्तों का दुख साला।"
+  },
+  {
+    "id": 142,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Shyam teri bansi jab bhi bajti hai,\nRadha ke dil mein preet ki tarang jagti hai."
+  },
+  {
+    "id": 143,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "कान्हा की भक्ति में वो रस है, जो कहीं और नहीं मिलता,\nजो डूब जाए इसमें एक बार, उसका जीवन कभी व्यर्थ नहीं खिलता।"
+  },
+  {
+    "id": 144,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Radhe Radhe japo chale aayenge Bihari,\nKripa barsegi unki tum par sabse bhari."
+  },
+  {
+    "id": 145,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "पलकों के किनारे जो आँसू आए हैं, कन्हा की याद में हमने बहाए हैं,\nवो तो सुन लेते हैं दिल की हर धड़कन, तभी तो हम उनके दर पर आए हैं।"
+  },
+  {
+    "id": 146,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Choti choti gaiya, chhote chhote gwal,\nChhoto so mero madan gopal."
+  },
+  {
+    "id": 147,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "रूप सलोना, नैन कटीले, माथे पर मुकुट विराजे,\nकान्हा की एक छवी देखने को, मेरा पूरा जीवन तरसे।"
+  },
+  {
+    "id": 148,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Hare Krishna Hare Krishna, Krishna Krishna Hare Hare,\nKaat do prabhu mere janam-janam ke sankat saare."
+  },
+  {
+    "id": 149,
+    "category": "Jai Sri Krishna",
+    "lang": "hi",
+    "text": "सच्ची मोहब्बत का पाठ जिसने पढ़ाया, गीता का उपदेश देकर अर्जुन को बचाया,\nवही है मेरा साँवरिया सरकार, जिसने डूबती नैया को किनारे लगाया।"
+  },
+  {
+    "id": 150,
+    "category": "Jai Sri Krishna",
+    "lang": "en",
+    "text": "Achyutam Keshavam Krishna Damodaram,\nRadha Narayanam Janaki Vallabham."
+  },
+  {
+    "id": 151,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "हाथ में गदा, मुख में श्रीराम, संकट मोचन है इनका नाम,\nजो भी जपे दिल से हनुमान, उसके पूरे होते हैं बिगड़े काम।"
+  },
+  {
+    "id": 152,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Bajrangi jinki shaan hai, Shriram jinke pran hain,\nAise hanuman ji ko mera koti-koti pranam hai."
+  },
+  {
+    "id": 153,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "पवन तनय संकट हरन, मंगल मूरति रूप,\nराम लखन सीता सहित, हृदय बसहु सुर भूप।"
+  },
+  {
+    "id": 154,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Ram ka diwana hai wo, sankat mochan kahlata hai,\nJo bhi dhyan lagaye bajrangi ka, wo sab dukh bhool jata hai."
+  },
+  {
+    "id": 155,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "बजरंगबली की भक्ति में जो शक्ति है, वो दुनिया में कहीं नहीं,\nइनके साए में जो आ जाए, उसे काल का भी डर नहीं।"
+  },
+  {
+    "id": 156,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Jai Hanuman gyan gun sagar, jai kapis tihun lok ujagar,\nRam doot atulit bal dhama, anjani putra pavansut nama."
+  },
+  {
+    "id": 157,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "जिनकी आँखों में श्रीराम बसते हैं, जिनके सीने में हनुमान हंसते हैं,\nउनके चरणों की धूल भी मिल जाए, तो सोए हुए भाग्य भी जगते हैं।"
+  },
+  {
+    "id": 158,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Sankat se jo bachaye, wo hanuman kahlata hai,\nJo dar par aakar sheesh jhukaye, wo sab khushiyan pata hai."
+  },
+  {
+    "id": 159,
+    "category": "Bajrangwali",
+    "lang": "hi",
+    "text": "लाल लंगोट हाथ में गदा, अंजनी के लाला हमेशा सदा,\nकृपा बनाए रखना अपने भक्तों पर, संकट मिटाते रहना सदा।"
+  },
+  {
+    "id": 160,
+    "category": "Bajrangwali",
+    "lang": "en",
+    "text": "Sita Ram charan rati more, anudin badhau anugrah tore,\nJai kapis jai bajrangi, raksha karo prabhu mere sangi."
+  },
+  {
+    "id": 161,
+    "category": "Love",
+    "lang": "hi",
+    "text": "तुमसे शुरू और तुम पर ही खत्म होती है दास्तान मेरी,\nतुम ही तो हो सबसे प्यारी जागीर मेरी।"
+  },
+  {
+    "id": 162,
+    "category": "Love",
+    "lang": "en",
+    "text": "Pyaar ka matlab sirf paana nahi hota,\nKisi ki khushi ke liye khud ko mita dena bhi ishq hai."
+  },
+  {
+    "id": 163,
+    "category": "Love",
+    "lang": "hi",
+    "text": "दिल का हाल कैसे बताएं तुम्हें, तुम तो हर धड़कन में शामिल हो,\nदूर रहकर भी तुम हमारे दिल के सबसे काबिल हो।"
+  },
+  {
+    "id": 164,
+    "category": "Love",
+    "lang": "en",
+    "text": "Teri baahon mein milta hai sukoon is dil ko,\nTu hi bata kaise chhod doon is pyari mehfil ko."
+  },
+  {
+    "id": 165,
+    "category": "Love",
+    "lang": "hi",
+    "text": "हजारों चेहरे हैं इस दुनिया में, पर मुझे सिर्फ एक तुम पसंद हो,\nतुम्हारी बातें, तुम्हारी मुस्कान मेरे दिल की पसंद हो।"
+  },
+  {
+    "id": 166,
+    "category": "Love",
+    "lang": "en",
+    "text": "Zindagi haseen lagne lagti hai jab tum sath hote ho,\nHar gam bhool jata hoon jab tum mere paas hote ho."
+  },
+  {
+    "id": 167,
+    "category": "Love",
+    "lang": "hi",
+    "text": "मोहब्बत कोई सौदा नहीं जो किया जाए,\nयह तो वो जज्बात है जो सिर्फ जिया जाए।"
+  },
+  {
+    "id": 168,
+    "category": "Love",
+    "lang": "en",
+    "text": "Tu meri subah ki pehli kiran aur raat ka akhri khwab hai,\nTere bina meri zindagi bilkul be-hisaab hai."
+  },
+  {
+    "id": 169,
+    "category": "Love",
+    "lang": "hi",
+    "text": "खुदा से मैंने एक दुआ मांगी, दुआ में सिर्फ तुम्हारी वफ़ा मांगी,\nज़िंदगी भर साथ रहे तुम्हारा, बस इतनी सी इल्तजा मांगी।"
+  },
+  {
+    "id": 170,
+    "category": "Love",
+    "lang": "en",
+    "text": "Dil ke rishte bade ajeeb hote hain,\nDoor rehkar bhi log kitne kareeb hote hain."
+  },
+  {
+    "id": 171,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "दिल तोड़ने वाले क्या जानें दर्द की कीमत,\nहम तो आज भी उनकी याद में रोते हैं रात भर।"
+  },
+  {
+    "id": 172,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Aankhein thak gayi hain aasmaan ko dekhte dekhte,\nPar wo laut kar nahi aaye jo keh kar gaye the."
+  },
+  {
+    "id": 173,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "भरोसा जितना ज़्यादा होता है, दर्द भी उतना ही गहरा मिलता है,\nयहाँ हर चेहरे के पीछे एक नया चेहरा मिलता है।"
+  },
+  {
+    "id": 174,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Khamoshi bohot kuch kehti hai sahib,\nKaan lagakar nahi, dil lagakar suno."
+  },
+  {
+    "id": 175,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "अंधेरे से मोहब्बत हो गई है हमें,\nक्योंकि उजाले में अक्सर अपने ही रंग बदलते हैं।"
+  },
+  {
+    "id": 176,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Zakhm khakar bhi haste hain hum bade haseen tarike se,\nKyuki humein maloom hai rone se koi apna nahi hota."
+  },
+  {
+    "id": 177,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "किस्मत के खेल भी अजीब होते हैं,\nजो दिल के करीब होते हैं, वो नसीब में नहीं होते।"
+  },
+  {
+    "id": 178,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Badal gaye hain wo raste jahan hum sath chalte the,\nAb toh bas yaadein hain jo sath chalti hain."
+  },
+  {
+    "id": 179,
+    "category": "Sad",
+    "lang": "hi",
+    "text": "तन्हाई का दर्द उनसे पूछो जिनके पास सब कुछ है,\nपर बात करने के लिए कोई अपना नहीं है।"
+  },
+  {
+    "id": 180,
+    "category": "Sad",
+    "lang": "en",
+    "text": "Yaad aati hai toh dil rota hai andar hi andar,\nPar chehre par muskaan rakhni padti hai zamane ke liye."
+  },
+  {
+    "id": 181,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "बराबरी करने की औकात नहीं थी तुम्हारी,\nतभी तो पीठ पीछे बात करने का रास्ता चुना।"
+  },
+  {
+    "id": 182,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Mera style thoda alag hai, copy mat karna,\nNahi toh khud ki pehchan kho baithoge."
+  },
+  {
+    "id": 183,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "हम वो आग हैं जो बुझाने से भी नहीं बुझती,\nहमारा नाम सुनकर तो दुश्मनों की साँसें भी रुकती हैं।"
+  },
+  {
+    "id": 184,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Don't check my attitude, it's beyond your reach,\nBetter improve your level first."
+  },
+  {
+    "id": 185,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "इज्जत दोगे तो इज्जत पाओगे,\nअकड़ दिखाओगे तो सीधे ब्लॉक लिस्ट में जाओगे।"
+  },
+  {
+    "id": 186,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "I am the boss of my own kingdom,\nI don't need anyone's permission to rule."
+  },
+  {
+    "id": 187,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "हमारी खामोशी को हमारी कमज़ोरी मत समझना,\nशेर जब शांत होता है, तो वो शिकार की तैयारी में होता है।"
+  },
+  {
+    "id": 188,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Attitude humara bhi bhari hai sahib,\nJo ek baar gaya, wo dobara laut kar nahi aata."
+  },
+  {
+    "id": 189,
+    "category": "Attitude",
+    "lang": "hi",
+    "text": "लोग जलते हैं हमारी कामयाबी देख कर,\nअभी तो शुरुआत है, आगे-आगे देखो होता है क्या।"
+  },
+  {
+    "id": 190,
+    "category": "Attitude",
+    "lang": "en",
+    "text": "Born to lead, not to follow,\nMy life, my rules, today and tomorrow."
+  },
+  {
+    "id": 191,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "सफलता की सीढ़ियाँ चढ़ना आसान नहीं होता,\nपर जो थक कर नहीं रुकता, वही इतिहास रचता है।"
+  },
+  {
+    "id": 192,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Your only limit is your mind,\nBreak the boundaries and shine bright."
+  },
+  {
+    "id": 193,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "वक्त बदलने में वक्त नहीं लगता,\nबस मेहनत करते रहो, तुम्हारा भी दौर आएगा।"
+  },
+  {
+    "id": 194,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Dream big, work hard, stay focused,\nAnd surround yourself with good people."
+  },
+  {
+    "id": 195,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "जीत का मज़ा तब ही आता है,\nजब हार का डर पूरी तरह से खत्म हो जाए।"
+  },
+  {
+    "id": 196,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Failures are the stepping stones to success,\nDon't stop, just learn and proceed."
+  },
+  {
+    "id": 197,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "जो मुस्कुरा रहा है, उसे दर्द ने पाला होगा,\nजो चल रहा है, उसके पाँव में छाला होगा।"
+  },
+  {
+    "id": 198,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Believe in yourself and you will be unstoppable,\nNothing is impossible if your resolve is stable."
+  },
+  {
+    "id": 199,
+    "category": "Motivational",
+    "lang": "hi",
+    "text": "मैदान में हारा हुआ इंसान फिर से जीत सकता है,\nलेकिन मन से हारा हुआ इंसान कभी नहीं जीत सकता।"
+  },
+  {
+    "id": 200,
+    "category": "Motivational",
+    "lang": "en",
+    "text": "Hard work beats talent when talent doesn't work hard,\nKeep pushing your limits."
+  },
+
+
